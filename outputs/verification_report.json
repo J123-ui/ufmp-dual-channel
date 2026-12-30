@@ -1,0 +1,109 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "item": "PC1 解释方差",
+      "actual": 0.1868,
+      "expected": 0.187,
+      "tolerance": 0.003,
+      "pass": true
+    },
+    {
+      "item": "PC2 解释方差",
+      "actual": 0.1529,
+      "expected": 0.153,
+      "tolerance": 0.003,
+      "pass": true
+    },
+    {
+      "item": "PC3 解释方差",
+      "actual": 0.1231,
+      "expected": 0.123,
+      "tolerance": 0.003,
+      "pass": true
+    },
+    {
+      "item": "PC4 解释方差",
+      "actual": 0.1069,
+      "expected": 0.107,
+      "tolerance": 0.003,
+      "pass": true
+    },
+    {
+      "item": "PC5 解释方差",
+      "actual": 0.0803,
+      "expected": 0.08,
+      "tolerance": 0.003,
+      "pass": true
+    },
+    {
+      "item": "K-Means 轮廓系数",
+      "actual": 0.1698,
+      "expected": 0.17,
+      "tolerance": 0.02,
+      "pass": true,
+      "note": "聚类标签可置换；不同 Spark 版本允许小幅差异"
+    },
+    {
+      "item": "Butyric_acid_mM 随机森林首位及重要性",
+      "actual": {
+        "first": "CLOS1",
+        "importance": 0.22468
+      },
+      "expected": {
+        "first": "CLOS1",
+        "importance": 0.225
+      },
+      "tolerance": 0.02,
+      "pass": true,
+      "note": "固定随机种子 42；不同 Spark 版本允许小幅差异"
+    },
+    {
+      "item": "Succinic_acid_mM 随机森林首位及重要性",
+      "actual": {
+        "first": "ACT2",
+        "importance": 0.15415
+      },
+      "expected": {
+        "first": "ACT2",
+        "importance": 0.154
+      },
+      "tolerance": 0.02,
+      "pass": true,
+      "note": "固定随机种子 42；不同 Spark 版本允许小幅差异"
+    },
+    {
+      "item": "ACT2—Succinic_acid_mM Pearson r",
+      "actual": 0.9316219397000968,
+      "expected": 0.93,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "item": "CLOS1—Butyric_acid_mM Pearson r",
+      "actual": 0.8885668309198804,
+      "expected": 0.89,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "item": "SPH2—Ethanol_mM Pearson r",
+      "actual": 0.098822854320613,
+      "expected": 0.1,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "item": "SPH2—Hexanoic_acid_mM Pearson r",
+      "actual": 0.5380749264549768,
+      "expected": 0.54,
+      "tolerance": 0.005,
+      "pass": true
+    },
+    {
+      "item": "80 项基因证据判定及支持基因",
+      "pass": true,
+      "expected": "与 reference_outputs/rule_based_verdicts.json 完全一致"
+    }
+  ]
+}

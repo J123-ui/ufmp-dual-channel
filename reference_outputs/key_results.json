@@ -1,0 +1,17 @@
+{
+  "pca_explained_variance": [0.187, 0.153, 0.123, 0.107, 0.080],
+  "kmeans_k": 5,
+  "kmeans_silhouette": 0.170,
+  "pearson_correlation": {
+    "ACT2|Succinic_acid_mM": 0.93,
+    "CLOS1|Butyric_acid_mM": 0.89,
+    "SPH2|Ethanol_mM": 0.10,
+    "SPH2|Hexanoic_acid_mM": 0.54
+  },
+  "random_forest_numTrees": 50,
+  "random_forest_top1": {
+    "Butyric_acid_mM": {"mag": "CLOS1", "importance": 0.225},
+    "Succinic_acid_mM": {"mag": "ACT2", "importance": 0.154}
+  },
+  "note": "数值为论文报告值。聚类与随机森林的复跑允许小幅环境相关差异，具体容差见 src/verify_results.py。"
+}

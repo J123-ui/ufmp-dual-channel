@@ -1,0 +1,783 @@
+{
+ "ACID1": {
+  "lactose_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "UDP-glucose 4-epimerase"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase",
+    "isopentenyl diphosphate isomerase/L-lactate dehydrogenase-like FMN-dependent dehydrogenase",
+    "malate/lactate dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "L-lactate utilization protein LutB",
+    "nickel-dependent lactate racemase",
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase",
+    "isopentenyl diphosphate isomerase/L-lactate dehydrogenase-like FMN-dependent dehydrogenase",
+    "malate/lactate dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "NAD(P)-dependent dehydrogenase (short-subunit alcohol dehydrogenase family)",
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "alcohol dehydrogenase",
+    "alcohol dehydrogenase YqhD (iron-dependent ADH family)",
+    "alcohol dehydrogenase class IV",
+    "aryl-alcohol dehydrogenase-like predicted oxidoreductase"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "phosphotransacetylase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "enoyl-CoA hydratase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "electron transfer flavoprotein alpha subunit",
+    "electron transfer flavoprotein beta subunit",
+    "CoA:oxalate CoA-transferase",
+    "butyrate kinase",
+    "butyryl-CoA:acetate CoA-transferase",
+    "citrate lyase subunit alpha/citrate CoA-transferase",
+    "glutaconate CoA-transferase subunit A",
+    "glutaconate CoA-transferase subunit B",
+    "succinyl-CoA:acetate CoA-transferase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "enoyl-CoA hydratase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "electron transfer flavoprotein alpha subunit",
+    "electron transfer flavoprotein beta subunit"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphoenolpyruvate carboxykinase (ATP)",
+    "pyruvate carboxylase",
+    "pyruvate carboxylase subunit B",
+    "3-isopropylmalate dehydrogenase",
+    "malate dehydrogenase (oxaloacetate-decarboxylating)",
+    "tartrate dehydrogenase/decarboxylase/D-malate dehydrogenase",
+    "fumarate hydratase class II",
+    "fumarate reductase flavoprotein subunit"
+   ]
+  }
+ },
+ "ACT2": {
+  "lactose_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "beta-galactosidase",
+    "beta-galactosidase/beta-glucuronidase",
+    "Na+/melibiose symporter-like transporter",
+    "raffinose/stachyose/melibiose transport system permease protein",
+    "raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "UDP-glucose 4-epimerase",
+    "UDPglucose--hexose-1-phosphate uridylyltransferase",
+    "galactokinase",
+    "galactose mutarotase-like enzyme",
+    "galactose-1-phosphate uridylyltransferase"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "L-lactate dehydrogenase",
+    "L-lactate dehydrogenase (cytochrome)",
+    "malate/lactate dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "L-lactate dehydrogenase",
+    "L-lactate dehydrogenase (cytochrome)",
+    "malate/lactate dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "支持",
+   "genes": [
+    "acyl-CoA reductase-like NAD-dependent aldehyde dehydrogenase",
+    "D-arabinose 1-dehydrogenase-like Zn-dependent alcohol dehydrogenase",
+    "NAD(P)-dependent dehydrogenase (short-subunit alcohol dehydrogenase family)",
+    "S-(hydroxymethyl)glutathione dehydrogenase/alcohol dehydrogenase",
+    "alcohol dehydrogenase",
+    "aryl-alcohol dehydrogenase (NADP+)",
+    "aryl-alcohol dehydrogenase-like predicted oxidoreductase"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "phosphate acetyltransferase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "electron transfer flavoprotein alpha subunit",
+    "electron transfer flavoprotein beta subunit",
+    "electron transfer flavoprotein-quinone oxidoreductase",
+    "L-carnitine CoA-transferase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "不支持",
+   "genes": [
+    "electron transfer flavoprotein alpha subunit",
+    "electron transfer flavoprotein beta subunit",
+    "electron transfer flavoprotein-quinone oxidoreductase"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphoenolpyruvate carboxykinase (GTP)",
+    "3-isopropylmalate dehydrogenase",
+    "malate dehydrogenase",
+    "fumarate hydratase class I",
+    "fumarate hydratase class II",
+    "fumarate reductase flavoprotein subunit",
+    "succinate dehydrogenase / fumarate reductase cytochrome b subunit",
+    "succinate dehydrogenase / fumarate reductase flavoprotein subunit",
+    "succinate dehydrogenase / fumarate reductase iron-sulfur subunit",
+    "succinate dehydrogenase/fumarate reductase cytochrome b subunit (b558 family)"
+   ]
+  }
+ },
+ "ATO3": {
+  "lactose_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "beta-galactosidase",
+    "evolved beta-galactosidase subunit alpha",
+    "evolved beta-galactosidase subunit beta",
+    "Na+/melibiose symporter-like transporter",
+    "raffinose/stachyose/melibiose transport system permease protein",
+    "raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "UDP-glucose 4-epimerase",
+    "UDPglucose--hexose-1-phosphate uridylyltransferase",
+    "fructose-bisphosphate aldolase class II/tagatose 1,6-diphosphate aldolase GatY/KbaY",
+    "galactokinase",
+    "galactose mutarotase-like enzyme",
+    "tagatose 6-phosphate kinase",
+    "tagatose-6-phosphate ketose/aldose isomerase"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase",
+    "isopentenyl diphosphate isomerase/L-lactate dehydrogenase-like FMN-dependent dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase",
+    "isopentenyl diphosphate isomerase/L-lactate dehydrogenase-like FMN-dependent dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "NAD(P)-dependent dehydrogenase (short-subunit alcohol dehydrogenase family)",
+    "Zn-dependent alcohol dehydrogenase",
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "alcohol dehydrogenase YqhD (iron-dependent ADH family)",
+    "alcohol dehydrogenase class IV",
+    "aryl-alcohol dehydrogenase"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "部分支持",
+   "genes": [
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "phosphoenolpyruvate carboxykinase (ATP)",
+    "phosphoenolpyruvate carboxylase",
+    "3-isopropylmalate dehydrogenase",
+    "malate dehydrogenase (oxaloacetate-decarboxylating)",
+    "fumarate hydratase class II"
+   ]
+  }
+ },
+ "ATO6": {
+  "lactose_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "Na+/melibiose symporter-like transporter",
+    "raffinose/stachyose/melibiose transport system permease protein",
+    "raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "UDP-glucose 4-epimerase",
+    "UDPglucose--hexose-1-phosphate uridylyltransferase",
+    "fructose-bisphosphate aldolase class II/tagatose 1,6-diphosphate aldolase GatY/KbaY",
+    "galactokinase",
+    "galactose mutarotase-like enzyme",
+    "tagatose 6-phosphate kinase",
+    "tagatose-6-phosphate ketose/aldose isomerase"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase",
+    "isopentenyl diphosphate isomerase/L-lactate dehydrogenase-like FMN-dependent dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase",
+    "isopentenyl diphosphate isomerase/L-lactate dehydrogenase-like FMN-dependent dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "NAD(P)-dependent dehydrogenase (short-subunit alcohol dehydrogenase family)",
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "alcohol dehydrogenase YqhD (iron-dependent ADH family)",
+    "alcohol dehydrogenase class IV",
+    "aryl-alcohol dehydrogenase"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxyacyl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "butyrate kinase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "部分支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxyacyl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "phosphoenolpyruvate carboxykinase (ATP)",
+    "phosphoenolpyruvate carboxylase",
+    "fumarate reductase flavoprotein subunit"
+   ]
+  }
+ },
+ "BIF11": {
+  "lactose_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "beta-glucosidase/6-phospho-beta-glucosidase/beta-galactosidase/protein tyrosine/serine phosphatase",
+    "raffinose/stachyose/melibiose transport system permease protein",
+    "raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "UDP-glucose 4-epimerase",
+    "UDPglucose--hexose-1-phosphate uridylyltransferase",
+    "galactokinase"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "NAD(P)-dependent dehydrogenase (short-subunit alcohol dehydrogenase family)",
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "alcohol dehydrogenase",
+    "alcohol dehydrogenase YqhD (iron-dependent ADH family)",
+    "aryl-alcohol dehydrogenase-like predicted oxidoreductase",
+    "zinc-binding alcohol dehydrogenase family protein"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "部分支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphoenolpyruvate carboxylase",
+    "3-isopropylmalate dehydrogenase",
+    "malate dehydrogenase (oxaloacetate-decarboxylating)",
+    "succinate dehydrogenase / fumarate reductase flavoprotein subunit",
+    "succinate dehydrogenase / fumarate reductase iron-sulfur subunit"
+   ]
+  }
+ },
+ "BIF18": {
+  "lactose_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "beta-galactosidase",
+    "Na+/melibiose symporter-like transporter",
+    "raffinose/stachyose/melibiose transport system permease protein",
+    "raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "UDP-glucose 4-epimerase",
+    "UDPglucose--hexose-1-phosphate uridylyltransferase",
+    "galactokinase"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "L-lactate permease",
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "alcohol dehydrogenase",
+    "alcohol dehydrogenase class IV",
+    "aryl-alcohol dehydrogenase-like predicted oxidoreductase"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "不支持",
+   "genes": []
+  },
+  "caproate_chain_elongation": {
+   "verdict": "不支持",
+   "genes": []
+  },
+  "succinate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphoenolpyruvate carboxylase",
+    "3-isopropylmalate dehydrogenase",
+    "succinate dehydrogenase / fumarate reductase flavoprotein subunit",
+    "succinate dehydrogenase / fumarate reductase iron-sulfur subunit"
+   ]
+  }
+ },
+ "BIF2": {
+  "lactose_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "beta-galactosidase",
+    "beta-glucosidase/6-phospho-beta-glucosidase/beta-galactosidase/protein tyrosine/serine phosphatase",
+    "lactose/raffinose/galactose permease",
+    "multiple sugar transport system substrate-binding protein/raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "raffinose/stachyose/melibiose transport system permease protein",
+    "raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "UDP-glucose 4-epimerase",
+    "UDPglucose--hexose-1-phosphate uridylyltransferase",
+    "galactokinase"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "NAD(P)-dependent dehydrogenase (short-subunit alcohol dehydrogenase family)",
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "alcohol dehydrogenase",
+    "aryl-alcohol dehydrogenase-like predicted oxidoreductase",
+    "zinc-binding alcohol dehydrogenase family protein"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "部分支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydrogenase"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphoenolpyruvate carboxylase",
+    "3-isopropylmalate dehydrogenase",
+    "succinate dehydrogenase / fumarate reductase flavoprotein subunit",
+    "succinate dehydrogenase / fumarate reductase iron-sulfur subunit"
+   ]
+  }
+ },
+ "CLOS1": {
+  "lactose_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "UDP-glucose 4-epimerase",
+    "galactose mutarotase-like enzyme",
+    "galactose-6-phosphate isomerase",
+    "tagatose 1,6-diphosphate aldolase GatY/KbaY",
+    "tagatose 6-phosphate kinase",
+    "tagatose-1,6-bisphosphate aldolase non-catalytic subunit AgaZ/GatZ"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "L-lactate utilization protein LutB",
+    "lactate permease",
+    "nickel-dependent lactate racemase",
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "NAD(P)-dependent dehydrogenase (short-subunit alcohol dehydrogenase family)",
+    "alcohol dehydrogenase YqhD (iron-dependent ADH family)",
+    "alcohol dehydrogenase class IV"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydratase",
+    "enoyl-CoA hydratase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "butyryl-CoA dehydrogenase",
+    "electron transfer flavoprotein alpha subunit",
+    "electron transfer flavoprotein beta subunit",
+    "electron transfer flavoprotein-quinone oxidoreductase",
+    "4-hydroxybutyrate CoA-transferase",
+    "propionate CoA-transferase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "3-hydroxybutyryl-CoA dehydratase",
+    "enoyl-CoA hydratase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "butyryl-CoA dehydrogenase",
+    "electron transfer flavoprotein alpha subunit",
+    "electron transfer flavoprotein beta subunit",
+    "electron transfer flavoprotein-quinone oxidoreductase"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "支持",
+   "genes": [
+    "pyruvate carboxylase",
+    "3-isopropylmalate dehydrogenase",
+    "malate dehydrogenase (oxaloacetate-decarboxylating)",
+    "fumarate hydratase subunit alpha",
+    "fumarate hydratase subunit beta",
+    "succinate dehydrogenase/fumarate reductase flavoprotein subunit"
+   ]
+  }
+ },
+ "LCO1": {
+  "lactose_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "arabinogalactan endo-1,4-beta-galactosidase",
+    "beta-galactosidase",
+    "lactose/L-arabinose transport system permease protein",
+    "lactose/L-arabinose transport system substrate-binding protein",
+    "melibiose permease",
+    "melibiose permease/lactose/raffinose/galactose permease",
+    "raffinose/stachyose/melibiose transport system permease protein",
+    "raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "UDP-glucose 4-epimerase",
+    "UDPglucose--hexose-1-phosphate uridylyltransferase",
+    "galactokinase",
+    "galactose mutarotase-like enzyme"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "L-lactate utilization protein LutB",
+    "D-lactate dehydrogenase",
+    "L-lactate dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "alcohol dehydrogenase",
+    "alcohol dehydrogenase YqhD (iron-dependent ADH family)",
+    "alcohol dehydrogenase class IV"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "enoyl-CoA hydratase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "butyryl-CoA dehydrogenase",
+    "electron transfer flavoprotein alpha subunit",
+    "electron transfer flavoprotein beta subunit",
+    "3-oxoacid CoA-transferase subunit A",
+    "butyryl-CoA:acetate CoA-transferase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "支持",
+   "genes": [
+    "acetyl-CoA C-acetyltransferase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "enoyl-CoA hydratase",
+    "3-hydroxybutyryl-CoA dehydrogenase",
+    "butyryl-CoA dehydrogenase",
+    "electron transfer flavoprotein alpha subunit",
+    "electron transfer flavoprotein beta subunit"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphoenolpyruvate carboxykinase (ATP)",
+    "3-isopropylmalate dehydrogenase",
+    "malate dehydrogenase (oxaloacetate-decarboxylating)",
+    "fumarate hydratase subunit alpha",
+    "fumarate hydratase subunit beta",
+    "fumarate reductase flavoprotein subunit",
+    "fumarate reductase flavoprotein subunit/NADH-quinone oxidoreductase subunit F",
+    "succinate dehydrogenase / fumarate reductase flavoprotein subunit",
+    "succinate dehydrogenase / fumarate reductase iron-sulfur subunit",
+    "succinate dehydrogenase/fumarate reductase cytochrome b subunit"
+   ]
+  }
+ },
+ "SPH2": {
+  "lactose_utilization": {
+   "verdict": "支持",
+   "genes": [
+    "beta-galactosidase",
+    "Na+/melibiose symporter-like transporter",
+    "raffinose/stachyose/melibiose transport system permease protein",
+    "raffinose/stachyose/melibiose transport system substrate-binding protein",
+    "1-phosphofructokinase/tagatose 6-phosphate kinase",
+    "UDP-glucose 4-epimerase",
+    "UDPglucose--hexose-1-phosphate uridylyltransferase",
+    "galactokinase",
+    "galactokinase/galacturonokinase",
+    "galactose mutarotase-like enzyme"
+   ]
+  },
+  "lactate_production": {
+   "verdict": "支持",
+   "genes": [
+    "D-lactate dehydrogenase"
+   ]
+  },
+  "lactate_utilization": {
+   "verdict": "部分支持",
+   "genes": [
+    "D-lactate dehydrogenase"
+   ]
+  },
+  "ethanol_production": {
+   "verdict": "支持",
+   "genes": [
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "aldehyde dehydrogenase (NAD+)",
+    "NAD(P)-dependent dehydrogenase (short-subunit alcohol dehydrogenase family)",
+    "acetaldehyde dehydrogenase/alcohol dehydrogenase",
+    "alcohol dehydrogenase YqhD (iron-dependent ADH family)",
+    "aryl-alcohol dehydrogenase-like predicted oxidoreductase"
+   ]
+  },
+  "acetate_production": {
+   "verdict": "支持",
+   "genes": [
+    "phosphate acetyltransferase",
+    "acetate kinase"
+   ]
+  },
+  "butyrate_production": {
+   "verdict": "不支持",
+   "genes": [
+    "enoyl-CoA hydratase"
+   ]
+  },
+  "caproate_chain_elongation": {
+   "verdict": "不支持",
+   "genes": [
+    "enoyl-CoA hydratase"
+   ]
+  },
+  "succinate_production": {
+   "verdict": "部分支持",
+   "genes": [
+    "phosphoenolpyruvate carboxykinase (GTP)",
+    "pyruvate carboxylase subunit B",
+    "3-isopropylmalate dehydrogenase",
+    "malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+)",
+    "fumarate hydratase class II"
+   ]
+  }
+ }
+}

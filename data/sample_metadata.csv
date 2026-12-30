@@ -1,0 +1,21 @@
+﻿sample,day,period,platform,sra
+Day0,0,A,Illumina NovaSeq S4,SRX12654481
+Day12,12,A,Illumina NovaSeq S4,SRX12654482
+Day24,24,A,PacBio Sequel II,SAMN18243588
+Day36,36,A,Illumina NovaSeq S4,SRX12654483
+Day44,44,B,PacBio Sequel II,SAMN18243037
+Day49,49,B,Illumina NovaSeq S4,SRX12654484
+Day54,54,B,Illumina NovaSeq S4,SRX12654502
+Day60,60,C,PacBio Sequel II,SAMN18243139
+Day66,66,C,Illumina NovaSeq S4,SRX12654503
+Day72,72,C,Illumina NovaSeq S4,SRX12655142
+Day78,78,C,Illumina NovaSeq S4,SRX12655143
+Day84,84,C,Illumina NovaSeq S4,SRX12655158
+Day97,97,D,Illumina NovaSeq S4,SRX12655187
+Day108,108,D,Illumina NovaSeq S4,SRX12655904
+Day120,120,E,Illumina NovaSeq S4,SRX12655888
+Day126,126,E,Illumina NovaSeq S4,SRX12655887
+Day146,146,E,Illumina NovaSeq S4,SRX12655903
+Day168,168,E,Illumina NovaSeq S4,SRX12655961
+Day192,192,E,Illumina NovaSeq S4,SRX12655976
+Day216,216,E,PacBio Sequel II,SAMN18243112

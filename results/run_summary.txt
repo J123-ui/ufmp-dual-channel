@@ -1,0 +1,11 @@
+﻿样本数: 20
+MAG 特征数: 217
+PCA 解释方差: [0.1868, 0.1529, 0.1231, 0.1069, 0.0803]
+K-Means 轮廓系数: 0.1698
+Ethanol_mM  top3 MAG: ATO3(0.157), UW_MP_ANA1_1(0.135), UW_MP_LEUC1_1(0.124)
+Lactic_acid_mM  top3 MAG: UW_Xyl_COR6(0.177), UW_TS_EGG1_1(0.167), UW_MP_ACUT1_1(0.117)
+Succinic_acid_mM  top3 MAG: ACT2(0.154), UW_MP_BACTE3_1(0.112), UW_MP_CLOS2_1(0.111)
+Acetic_acid_mM  top3 MAG: UW_MP_BACIL2_1(0.146), UW_DM_BURK1_1(0.082), BIF2(0.082)
+Butyric_acid_mM  top3 MAG: CLOS1(0.225), UW_DM_CLOS2_1(0.176), UW_MP_SCHLAC1_1(0.082)
+Hexanoic_acid_mM  top3 MAG: UW_MP_LCO4_1(0.146), ATO6(0.13), UW_MP_ANA3_1(0.065)
+Octanoic_acid_mM  top3 MAG: ATO3(0.195), UW_MP_ANA1_1(0.185), UW_TS_EUB1_1(0.13)
